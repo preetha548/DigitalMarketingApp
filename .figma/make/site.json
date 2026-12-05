@@ -1,0 +1,10 @@
+{
+  "description": "Plan and manage digital marketing campaigns, track performance, and organize channels in one place to help businesses reach audiences and grow.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
